@@ -1,0 +1,29 @@
+/* Estilos simples y limpios */
+:root{--accent:#6b2a7b;--muted:#666}
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#fafafa;color:#222}
+.wrap{max-width:1000px;margin:0 auto;padding:16px}
+.site-header{background:#ffffff;border-bottom:1px solid #eee}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between}
+.brand a{color:var(--accent);text-decoration:none;font-size:28px}
+.main-nav a{margin-left:12px;color:#333;text-decoration:none}
+.main-nav .welcome{margin-right:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:16px}
+.card{background:#3f8784;padding:12px;border:1px solid #ececec;border-radius:6px}
+.thumb{width:100%;height:150px;object-fit:cover;border-radius:4px;background:#f0f0f0}
+.thumb.placeholder{display:flex;align-items:center;justify-content:center;height:150px;color:#999;background:#f6f6f6}
+.card h3{margin:8px 0 4px 0}
+.muted{color:var(--muted);font-size:13px}
+.price{font-weight:bold;margin-top:8px}
+.smallform{display:flex;gap:8px;margin-top:8px;align-items:center}
+.qty{width:60px}
+.details{margin-left:auto;text-decoration:none;color:var(--accent)}
+.product-detail{display:flex;gap:20px;margin-top:16px}
+.product-detail .left{flex:1}
+.product-detail .right{flex:2}
+.form{display:flex;flex-direction:column;gap:8px;max-width:480px}
+.error{color:#b00020}
+.site-footer{background:#3a1896;border-top:1px solid #b93e3e;padding:12px;margin-top:24px}
+.carttable{width:100%;border-collapse:collapse}
+.carttable th,.carttable td{padding:8px;border:1px solid #0d1850}
+.admintable{width:100%;border-collapse:collapse}
+.admintable th,.admintable td{padding:8px;border:1px solid #ddd}
